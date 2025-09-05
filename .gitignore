@@ -1,0 +1,6 @@
+*.json
+taxfix-471112-770ae029407a.json
+__pycache__/
+*.pyc
+.env
+.env.*
